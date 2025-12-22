@@ -68,11 +68,6 @@ const handlePageChange = (page: number) => {
     filters.page = page;
     saveFiltersToUrl(filters);
     loadResults();
-
-    window.scrollTo({
-        top: 400,
-        behavior: 'smooth',
-    });
 };
 
 const handleReset = () => {
